@@ -26,7 +26,7 @@ La API permite:
 ### 1. Clonar el repositorio
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/Joanpe8/gastos-inmuebles
 cd gastos-inmuebles
 ```
 
@@ -46,6 +46,8 @@ php artisan key:generate
 ### 4. Configurar la base de datos
 
 El proyecto utiliza SQLite.
+
+New-Item database/database.sqlite -ItemType File
 
 Asegurarse que existe el archivo `database/database.sqlite` y de que el archivo `.env` contiene:
 
